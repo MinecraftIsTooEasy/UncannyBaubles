@@ -2,6 +2,10 @@
 
 ---
 
+# Uncanny Baubles-v1.0.5
+
+- Fixed Eternal Steak and Eternal Cooked Steak being harmed by pepsin
+
 # Uncanny Baubles-v1.0.4
 
 - Optimized a large amount of code structure, with several bauble feature implementations organized and reused

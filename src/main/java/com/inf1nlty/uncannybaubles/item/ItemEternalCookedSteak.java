@@ -24,6 +24,11 @@ public class ItemEternalCookedSteak extends ItemMeat {
     }
 
     @Override
+    public boolean isHarmedByPepsin() {
+        return false;
+    }
+
+    @Override
     public float getCompostingValue() {
         return 0.0F;
     }

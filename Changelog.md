@@ -2,6 +2,10 @@
 
 ---
 
+# Uncanny Baubles-v1.0.6
+
+- Fixed the Broken Ankh triggering and going on cooldown after nonlethal hits. It now activates only if the damage is still lethal after armor, absorption, and other defenses are applied
+
 # Uncanny Baubles-v1.0.5
 
 - Fixed Eternal Steak and Eternal Cooked Steak being harmed by pepsin

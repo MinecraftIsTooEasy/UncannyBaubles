@@ -19,7 +19,7 @@
     "bezoar.BezoarPoisonImmunityMixin",
     "bottledcloud.BottledCloudEntityLivingBaseMixin",
     "brokenankh.BrokenAnkhCooldownMixin",
-    "brokenankh.BrokenAnkhTotemMixin",
+    "brokenankh.EntityLivingBaseMixin",
     "crossnecklace.CrossNecklaceResistantMixin",
     "diggingclaws.DiggingClawsSpeedMixin",
     "EntityLivingBaseDropBaublesMixin",

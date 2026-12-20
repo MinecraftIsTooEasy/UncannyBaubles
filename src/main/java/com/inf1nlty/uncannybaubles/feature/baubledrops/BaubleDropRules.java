@@ -15,7 +15,6 @@ import net.minecraft.EntityPlayer;
 import net.minecraft.EntitySilverfish;
 import net.minecraft.EntityWitch;
 import net.minecraft.Item;
-import net.minecraft.World;
 
 public final class BaubleDropRules {
 
@@ -46,8 +45,7 @@ public final class BaubleDropRules {
     private static void tryDrop(EntityLivingBase entity, boolean matches, Item item, double probability) {
         if (!matches || item == null) return;
 
-        World world = entity.worldObj;
-        if (RandomUtil.rollChance(world.rand, probability)) {
+        if (RandomUtil.rollChance(probability)) {
             entity.dropItem(item);
         }
     }

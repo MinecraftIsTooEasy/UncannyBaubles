@@ -5,6 +5,7 @@
 # Uncanny Baubles-v1.0.6
 
 - Fixed the Broken Ankh triggering and going on cooldown after nonlethal hits. It now activates only if the damage is still lethal after armor, absorption, and other defenses are applied
+- Bauble drops and Lucky Clover bonus drops now use independent rolls, with no change to default drop rates
 
 # Uncanny Baubles-v1.0.5
 

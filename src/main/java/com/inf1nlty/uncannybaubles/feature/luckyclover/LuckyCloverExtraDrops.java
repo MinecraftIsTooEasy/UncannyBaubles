@@ -1,5 +1,6 @@
 package com.inf1nlty.uncannybaubles.feature.luckyclover;
 
+import com.inf1nlty.uncannybaubles.util.RandomUtil;
 import net.minecraft.Block;
 import net.minecraft.EntityAncientBoneLord;
 import net.minecraft.EntityArachnid;
@@ -56,8 +57,6 @@ import net.minecraft.DamageSource;
 import net.minecraft.Item;
 import net.minecraft.ItemStack;
 
-import java.util.Random;
-
 public final class LuckyCloverExtraDrops {
 
     public static void applyIfEligible(EntityLivingBase entity, DamageSource source, int recentlyHit) {
@@ -72,8 +71,6 @@ public final class LuckyCloverExtraDrops {
     }
 
     public static void apply(EntityLivingBase entity) {
-        Random rand = entity.worldObj.rand;
-
         if (entity instanceof EntityMagmaCube magma) {
             if (magma.getSize() <= 1) {
                 entity.dropItem(Item.magmaCream.itemID, 1);
@@ -193,21 +190,21 @@ public final class LuckyCloverExtraDrops {
             entity.dropItem(Item.ironNugget.itemID, 1);
         }
         else if (entity instanceof EntityMooshroom) {
-            if (rand.nextBoolean()) {
+            if (RandomUtil.rollChance(0.5D)) {
                 entity.dropItem(Block.mushroomRed.blockID, 1);
             } else {
                 entity.dropItem(entity.isBurning() ? Item.beefCooked.itemID : Item.beefRaw.itemID, 1);
             }
         }
         else if (entity instanceof EntityCow) {
-            if (rand.nextBoolean()) {
+            if (RandomUtil.rollChance(0.5D)) {
                 entity.dropItem(Item.leather.itemID, 1);
             } else {
                 entity.dropItem(entity.isBurning() ? Item.beefCooked.itemID : Item.beefRaw.itemID, 1);
             }
         }
         else if (entity instanceof EntityChicken) {
-            if (rand.nextBoolean()) {
+            if (RandomUtil.rollChance(0.5D)) {
                 entity.dropItem(Item.feather.itemID, 1);
             } else {
                 entity.dropItem(entity.isBurning() ? Item.chickenCooked.itemID : Item.chickenRaw.itemID, 1);
@@ -217,7 +214,7 @@ public final class LuckyCloverExtraDrops {
             entity.dropItem(entity.isBurning() ? Item.porkCooked.itemID : Item.porkRaw.itemID, 1);
         }
         else if (entity instanceof EntitySheep sheep) {
-            if (rand.nextBoolean()) {
+            if (RandomUtil.rollChance(0.5D)) {
                 entity.dropItemStack(new ItemStack(Block.cloth.blockID, 1, sheep.getFleeceColor()));
             } else {
                 entity.dropItem(entity.isBurning() ? Item.lambchopCooked.itemID : Item.lambchopRaw.itemID, 1);
